@@ -18,4 +18,6 @@ from configurations import importer  # noqa
 importer.install()
 
 from django.core.asgi import get_asgi_application   # noqa
+import utils.transport
+import utils.session
 application = get_asgi_application()

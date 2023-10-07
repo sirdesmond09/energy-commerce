@@ -85,8 +85,9 @@ target/
 __pycache__/
 local_settings.py
 
-.env
 db.sqlite3
 venv
 *.json
 migrations/
+config.bat
+node_modules
